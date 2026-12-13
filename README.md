@@ -37,6 +37,16 @@ This is the second edition, rechecked line by line for the Microsoft cloud as it
 
 ## Quickstart
 
+| Chapters | Local check | Runtime |
+| --- | --- | --- |
+| 4 and 5 | Inspect an example device ID and the target group before using a test tenant | PowerShell and Microsoft Graph, separate from the Python environment |
+| 9 | Index a fictional handbook in a disposable search service | Azure Identity and Azure Search Documents |
+| 10 | Ask for a summary of one fictional policy | OpenAI and Streamlit |
+
+See the Python snapshot below for the resolved SDK versions. No tenant permissions are granted by the installation.
+
+For a repeatable dependency set, use Python 3.12 on Linux x86-64 in a fresh virtual environment. From the repository root run `python -m pip install -r requirements.txt -c constraints-py312.txt`. The [December 2026 snapshot](constraints-py312.txt) includes transitive dependencies. It was checked with the package resolver. Cloud resources, model availability and permissions still need separate verification.
+
 ```bash
 git clone https://github.com/JayRHa/intune-aaa-book-code
 cd intune-aaa-book-code

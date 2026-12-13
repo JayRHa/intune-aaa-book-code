@@ -1,5 +1,5 @@
 # Everything the Python listings in this repo import.
-# Pinned to the majors the book was written against (mid-2026).
+# Minimum versions for the listings. See constraints-py312.txt for a resolved environment.
 
 azure-identity>=1.19.0          # keyless auth: DefaultAzureCredential
 azure-search-documents>=11.6.0  # ch09 - Azure AI Search data plane + indexer client
